@@ -1,0 +1,3 @@
+if (numero < 0) {
+   printf("O número é negativo.");
+}

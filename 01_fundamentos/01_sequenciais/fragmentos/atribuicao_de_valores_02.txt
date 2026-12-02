@@ -1,0 +1,4 @@
+valor = 5; //atribuição de um valor constante
+valor1 = valor2; //atribuição valor de uma variável
+//Abaixo, atribuição de um resultado de uma operação
+soma = valor1 + valor2 + 10;

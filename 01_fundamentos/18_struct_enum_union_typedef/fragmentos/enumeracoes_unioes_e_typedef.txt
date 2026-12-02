@@ -1,0 +1,6 @@
+typedef enum situacao : unsigned char {
+    INATIVO = 'N',
+    ATIVO = 'S'
+} situacao_t;
+
+situacao_t situacao = ATIVO;

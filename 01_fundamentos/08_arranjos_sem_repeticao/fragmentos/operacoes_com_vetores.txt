@@ -1,0 +1,2 @@
+<t> vetor [<n>];
+int vetor [10];

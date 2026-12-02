@@ -1,0 +1,2 @@
+size_t tamanho = sizeof(unsigned short int);
+printf("%zu", tamanho);

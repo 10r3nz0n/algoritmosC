@@ -1,0 +1,5 @@
+long long int lerInt(char *mensagem);
+long long int lerIntPositivo(char *mensagem, int podeZero);
+long long int lerIntIntervalo(char *mensagem,
+                              long long int inicio,
+                              long long int fim);

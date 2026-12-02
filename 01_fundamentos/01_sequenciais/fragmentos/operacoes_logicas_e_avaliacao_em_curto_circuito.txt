@@ -1,0 +1,3 @@
+int divisor = 0;
+int numero = 20;
+int valido = divisor != 0 && numero / divisor > 2;

@@ -1,0 +1,7 @@
+// Instruções pré laço
+;
+while ( ? )  { //a condição
+        ; //instruções do laço: indentar
+}
+// Instruções pós laço
+;

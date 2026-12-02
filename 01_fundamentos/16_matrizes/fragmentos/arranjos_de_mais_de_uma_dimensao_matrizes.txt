@@ -1,0 +1,2 @@
+<TIPO DE DADO> <identificador>
+             [TAMANHO1] [TAMANHO2]...[TAMANHON];

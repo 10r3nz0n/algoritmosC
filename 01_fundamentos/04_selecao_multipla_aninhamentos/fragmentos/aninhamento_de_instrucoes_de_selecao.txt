@@ -1,0 +1,9 @@
+    maior = a;
+    if (b > maior) {
+        maior = b;
+    }
+    if (c > maior) {
+        maior = c;
+    }
+    ...
+    //neste tipo de lógica, não cabe usar o else.

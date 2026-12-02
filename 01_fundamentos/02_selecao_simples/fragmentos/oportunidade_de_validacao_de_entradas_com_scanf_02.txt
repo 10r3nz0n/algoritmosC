@@ -1,0 +1,7 @@
+printf("Digite um número inteiro: ");
+if ( scanf("%d", &numero)  != 1 ) {
+    printf("Entrada inválida. Era esperado um número inteiro.\n");
+    return 10; //interrompe o programa, retorno != 0 =sucesso
+}
+...
+//aqui a seguir, valida o número para o negócio: o valor informado

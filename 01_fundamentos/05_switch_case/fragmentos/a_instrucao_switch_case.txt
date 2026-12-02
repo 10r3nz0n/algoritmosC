@@ -1,0 +1,11 @@
+switch (variavel) {
+
+    case valor1: {
+            /* instrucoes */
+            break;
+        }
+    case valor2: /* instrucoes */
+        break;
+    default :
+        /* instrucoes para caso de valor nao tratado */
+}

@@ -1,0 +1,4 @@
+int idade;
+int leituras;
+leituras = scanf("%d", &idade);
+printf("Itens lidos: %d\n", leituras);

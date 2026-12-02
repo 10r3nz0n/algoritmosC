@@ -1,0 +1,7 @@
+    index = 0;
+    while (index < TAM) { //varredura while
+        printf ("Vetor[%d] == %d\n", index, vetor [index]);
+        index++;
+    }
+    return 0;
+}

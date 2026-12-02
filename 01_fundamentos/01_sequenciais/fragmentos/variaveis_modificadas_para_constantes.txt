@@ -1,0 +1,4 @@
+#define PI 3.14
+#define TAMANHO_MAXIMO 10
+#define EXPOENTE_QUADRADO 2
+#define EXPOENTE_CUBO 3

@@ -1,0 +1,4 @@
+int matricula;
+char nome[TAM_NOME];
+float media;
+situacao_t ativo;

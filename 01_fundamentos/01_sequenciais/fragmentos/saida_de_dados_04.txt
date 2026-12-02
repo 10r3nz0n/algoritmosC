@@ -1,0 +1,1 @@
+printf("Esta é uma cadeia de caracteres literal.");

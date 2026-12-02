@@ -1,0 +1,7 @@
+if (condicao) {
+    instrucao;
+    instrucao;
+} else {
+    instrucao;
+    instrucao;
+}

@@ -1,0 +1,1 @@
+void recebeVetor1 (int vetor[5]);

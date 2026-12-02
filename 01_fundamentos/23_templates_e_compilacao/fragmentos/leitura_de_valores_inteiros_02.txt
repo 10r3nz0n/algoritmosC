@@ -1,0 +1,9 @@
+long long int temperatura;
+int quantidade;
+long long int opcao;
+
+temperatura = lerInt("Temperatura inteira: ");
+quantidade = lerIntIntervalo("Quantidade (0 a 100): ",
+                             0, 100);
+opcao = lerIntPositivo("Informe uma opcao positiva: ",
+                       FALSO);

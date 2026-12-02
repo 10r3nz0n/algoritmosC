@@ -1,0 +1,2 @@
+printf("expr. de controle"); //ou
+printf("expr. de controle", lista de argumentos);

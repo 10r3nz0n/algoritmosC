@@ -1,0 +1,5 @@
+printf ("O Valor resultado é %d.", 10);
+
+printf ("\n%s, %d", "Lorenzon", 20); //quebrando linha antes
+
+printf ("%d + %d = %d", a, 2, a + 2); // a não é alterado

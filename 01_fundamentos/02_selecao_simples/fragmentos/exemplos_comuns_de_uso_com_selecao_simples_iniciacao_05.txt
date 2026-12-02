@@ -1,0 +1,3 @@
+if (opcao == 'S' || opcao == 's') {
+   printf("Opcao confirmada.");
+}

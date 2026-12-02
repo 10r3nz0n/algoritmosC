@@ -1,0 +1,1 @@
+scanf("string de controle", elemento ou lista de argumentos);

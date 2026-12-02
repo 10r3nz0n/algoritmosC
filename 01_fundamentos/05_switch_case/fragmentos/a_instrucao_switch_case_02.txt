@@ -1,0 +1,13 @@
+switch (mes) {
+        case 1:
+            printf("Janeiro\n");
+            break;
+        case 2:
+            printf("Fevereiro\n");
+            break;
+
+        case 3: // e assim por diante...
+            break;
+        default:
+            printf("Mes invalido\n");
+    }

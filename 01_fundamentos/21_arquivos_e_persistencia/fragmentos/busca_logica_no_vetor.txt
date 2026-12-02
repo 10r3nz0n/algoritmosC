@@ -1,0 +1,8 @@
+int buscarIndice(const cadastro_t *cadastro, int matricula) {
+    int i;
+    for (i = 0; i < cadastro->quantidade; i++) {
+        if (cadastro->alunos[i].matricula == matricula &&
+            cadastro->alunos[i].ativo == ATIVO) return i;
+    }
+    return -1;
+}

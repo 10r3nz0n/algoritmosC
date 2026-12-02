@@ -1,0 +1,21 @@
+//Criando o arranjo do tipo struct
+pessoa_t repositorioPessoas [5];
+
+index = 0;
+printf ("Informe o nome: ");
+if (scanf("%99s", repositorioPessoas[index].nome) != 1) {
+    return 1;
+}
+
+printf ("Informe a idade: ");
+if (scanf("%d", &repositorioPessoas[index].idade) != 1) {
+    return 1;
+}
+
+repositorioPessoas[index].id = index; // Atenção a esta prática!
+
+printf("Cadastro inserido com sucesso: "
+       "Id %d: Nome %s, idade: %d.\n",
+                        repositorioPessoas[index].id,
+                        repositorioPessoas[index].nome,
+                        repositorioPessoas[index].idade);

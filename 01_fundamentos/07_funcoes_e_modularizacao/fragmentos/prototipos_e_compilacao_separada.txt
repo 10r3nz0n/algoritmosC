@@ -1,0 +1,11 @@
+// protótipos (declarações)
+int somar(int, int);
+// ou: int somar(int primeiroValor, int segundoValor);
+// o escopo de protótipo permite omitir nomes
+
+// definição da função somar (corpo)
+int somar(int x, int y) {
+     int s;
+     s = x + y;
+     return (s);
+}

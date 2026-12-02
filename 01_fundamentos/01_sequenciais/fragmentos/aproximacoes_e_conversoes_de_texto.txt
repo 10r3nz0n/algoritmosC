@@ -1,0 +1,3 @@
+char digito = '7';
+int codigo = (int) digito; // 55 em ASCII
+int numero = digito - '0'; // 7

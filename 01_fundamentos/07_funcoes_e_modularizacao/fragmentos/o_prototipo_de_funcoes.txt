@@ -1,0 +1,13 @@
+//protótipo - header da funcao
+int somar (int , int);
+
+// 0u int soma (int primeiroValor, int segundoValor);
+
+int multiplica (int valor1, int valor2);
+
+//body da funcao
+int somar (int x, int y){
+     int s;
+     s = x + y;
+     return (s);
+}

@@ -1,0 +1,2 @@
+char nome[50];
+lerString(nome, "Informe seu nome completo: ", 50);

@@ -1,0 +1,6 @@
+long double temperatura;
+long double preco;
+
+temperatura = lerFloat("Informe a temperatura: ");
+preco = lerFloatPositivo("Informe o preco: ", FALSO);
+printf("Preco: %.2Lf\n", preco);

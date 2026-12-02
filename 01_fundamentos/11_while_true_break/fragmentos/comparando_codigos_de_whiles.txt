@@ -1,0 +1,10 @@
+while (1) {
+
+    printf ("Executando...\n");
+    printf ("Deseja continuar, (S/N)?\n");
+    scanf (" %c", &continuar);//observe o espaço
+
+    //difere a condição - fica sua contrária
+    if (continuar != 's' || continuar != 'S') break;
+
+}

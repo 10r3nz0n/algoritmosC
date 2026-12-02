@@ -1,0 +1,4 @@
+int vetor [8];
+int doisIndices[5][5];
+int matriz [2][2]; // = {{0,1},{8,5}};
+int atrizTridimensional [2][3][4];

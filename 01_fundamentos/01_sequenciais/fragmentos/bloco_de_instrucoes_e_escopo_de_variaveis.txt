@@ -1,0 +1,5 @@
+{  //início de bloco
+
+        ;  //declarações ou instruções do bloco
+
+}  //fim de bloco

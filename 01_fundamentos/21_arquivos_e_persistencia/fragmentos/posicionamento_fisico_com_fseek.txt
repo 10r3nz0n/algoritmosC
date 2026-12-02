@@ -1,0 +1,6 @@
+/* indiceFisico: primeira posicao igual a zero. */
+long deslocamento = (long)indiceFisico * (long)sizeof(aluno_t);
+if (fseek(arquivo, deslocamento, SEEK_SET) != 0) {
+    /* Tratar erro de posicionamento. */
+}
+/* A seguir: fread ou fwrite de um registro. */

@@ -1,0 +1,3 @@
+char texto[] = "2026";
+int numero;
+numero = atoi(texto);

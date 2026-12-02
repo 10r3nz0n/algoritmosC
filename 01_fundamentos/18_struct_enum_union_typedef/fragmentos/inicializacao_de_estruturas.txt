@@ -1,0 +1,7 @@
+typedef struct pessoa {
+    int id;
+    char nome[100]; // prefira usar char [n] aqui agora, sem char *
+    int idade;
+} pessoa_t;
+
+pessoa_t eu = {1, "Lorenzon", 19};

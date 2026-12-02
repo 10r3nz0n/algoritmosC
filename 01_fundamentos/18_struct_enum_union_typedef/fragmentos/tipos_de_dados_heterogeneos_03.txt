@@ -1,0 +1,6 @@
+typedef struct <nome> {
+          <TIPO DE DADO> <identificador>;
+              ...
+          <TIPO DE DADO_N> <identificador_N>;
+} <definicaoTipo_t>;
+<definicaoTipo_t> <nomeVar>;

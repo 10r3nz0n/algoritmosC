@@ -1,0 +1,8 @@
+cont = cont + 1;
+cont += 1;
+cont = cont - 1;
+cont++;
+++cont;
+--cont
+cont--;
+cont = cont + x; //x estando dentro do propósito de incremento

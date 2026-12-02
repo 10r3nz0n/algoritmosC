@@ -1,0 +1,6 @@
+    int index = 0;
+    for (index = 0 ; index < TAM ; index++) {
+        printf ("Vetor[%d] == %d\n", index, vetor [index]);
+    }
+    return 0;
+}

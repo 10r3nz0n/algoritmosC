@@ -1,0 +1,2 @@
+#define ERRO_IDADE 1
+#define SUCESSO 0

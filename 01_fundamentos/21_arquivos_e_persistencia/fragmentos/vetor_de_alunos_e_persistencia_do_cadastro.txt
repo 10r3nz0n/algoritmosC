@@ -1,0 +1,6 @@
+#define CAPACIDADE_ALUNOS 10
+
+typedef struct cadastro {
+    aluno_t alunos[CAPACIDADE_ALUNOS];
+    int quantidade;
+} cadastro_t;

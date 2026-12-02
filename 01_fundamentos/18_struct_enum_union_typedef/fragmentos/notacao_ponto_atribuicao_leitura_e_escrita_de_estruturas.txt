@@ -1,0 +1,13 @@
+auxPessoa.id = 0;
+printf ("Informe o nome: ");
+//mesma regra de & se fosse um char[]
+if (scanf("%99s", auxPessoa.nome) != 1) {
+    return 1;
+}
+printf ("Informe a idade: ");
+if (scanf("%d", &auxPessoa.idade) != 1) {
+    return 1;
+} // lê-se a idade de auxPessoa
+...
+printf ("Nome : %s, idade : %d.",
+                auxPessoa.nome, auxPessoa.idade);

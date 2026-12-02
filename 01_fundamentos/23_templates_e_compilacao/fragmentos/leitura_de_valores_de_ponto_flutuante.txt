@@ -1,0 +1,3 @@
+long double lerFloat(char *mensagem);
+long double lerFloatPositivo(char *mensagem,
+                             int podeNegativos);

@@ -1,0 +1,7 @@
+if (numero > 0 && (numero % 2) == 0) {
+    printf("\nResultado: O numero é PAR");
+    return 0;
+}
+
+// Uma condição falsa não significa necessariamente
+// que o número seja ímpar: pode ser zero ou negativo.

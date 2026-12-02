@@ -1,0 +1,6 @@
+for ( int i =  0;   //start
+    i < 5;      //condição continue V/ stop F
+        i++     ) //incremento, decremento, step (passo)
+{ //início de bloco
+        ; // instruções
+} //fim de bloco

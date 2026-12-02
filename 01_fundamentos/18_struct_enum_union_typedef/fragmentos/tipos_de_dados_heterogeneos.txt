@@ -1,0 +1,7 @@
+struct <nome> {
+          <TIPO DE DADO> <identificador>;
+              ...
+          <TIPO DE DADO_N> <identificador_N>
+};
+
+struct <nome> <nomeVar>;

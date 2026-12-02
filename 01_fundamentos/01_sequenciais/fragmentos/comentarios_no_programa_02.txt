@@ -1,0 +1,7 @@
+/* Programa: comentarioBloco.c
+   Escrito por: Lorenzon
+   Data de criação: 20-01-2025
+   Propósito: Ilustrar uso de comentários num programa C
+   Este é um comentário de bloco */
+
+#include <stdio.h> ...

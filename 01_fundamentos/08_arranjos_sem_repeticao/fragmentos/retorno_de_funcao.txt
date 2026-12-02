@@ -1,0 +1,2 @@
+int[ ] criarVetor() {   // inválido em C
+}

@@ -1,0 +1,2 @@
+int numeros[3];
+numeros = 0;

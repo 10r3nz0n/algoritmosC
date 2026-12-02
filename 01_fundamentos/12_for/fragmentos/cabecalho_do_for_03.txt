@@ -1,0 +1,5 @@
+i <= 10;        //inclusivo
+i < 10;     //não inclusivo
+x == y;
+!flag;
+1;

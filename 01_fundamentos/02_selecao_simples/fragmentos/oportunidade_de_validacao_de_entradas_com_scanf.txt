@@ -1,0 +1,4 @@
+if (scanf(formato, ...) != N) {
+    /* falha */
+    return CODIGO_ERRO;
+}

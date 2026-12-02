@@ -1,0 +1,2 @@
+fwrite(&matricula, sizeof(matricula), 1, arquivo);
+fread(&matricula, sizeof(matricula), 1, arquivo);

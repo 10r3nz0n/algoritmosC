@@ -1,0 +1,13 @@
+#define TAM_NOME 50
+
+typedef enum situacao : unsigned char {
+    INATIVO = 'N',
+    ATIVO = 'S'
+} situacao_t;
+
+typedef struct aluno {
+    int matricula;
+    float media;
+    situacao_t ativo;
+    char nome[TAM_NOME];
+} aluno_t;

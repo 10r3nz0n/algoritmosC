@@ -1,0 +1,7 @@
+do {
+    printf("Executando...\n");
+    printf("Deseja continuar? (s/n):\n");
+    if (scanf(" %c", &continuar) != 1) {
+        break;
+    }
+} while (continuar == 's' || continuar == 'S');

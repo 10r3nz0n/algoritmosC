@@ -1,0 +1,1 @@
+void funcao (int *valor, int valor2) {};

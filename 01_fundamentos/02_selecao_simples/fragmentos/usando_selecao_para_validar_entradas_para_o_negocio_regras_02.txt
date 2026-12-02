@@ -1,0 +1,9 @@
+// Validando após a entrada de dados
+if (idade < 0){
+    printf("Idade inválida para execução do programa!\n");
+    printf("Fim de execução!!!");
+    return ERRO_IDADE; // Interrompe a execução
+}
+// Continua
+...
+return SUCESSO;

@@ -1,0 +1,10 @@
+#include <stdio.h>
+
+FILE *arquivo = fopen("alunos.dat", "rb");
+if (arquivo == NULL) {
+    /* Tratar a falha de acordo com a operacao. */
+    perror("Nao foi possivel abrir o arquivo");
+} else {
+    /* Operacoes de leitura. */
+    fclose(arquivo);
+}

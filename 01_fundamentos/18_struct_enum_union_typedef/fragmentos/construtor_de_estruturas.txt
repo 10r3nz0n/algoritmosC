@@ -1,0 +1,8 @@
+pessoa_t newPessoa(int id, const char nome[], int idade) {
+    pessoa_t pessoa = {
+        .id = id,
+        .idade = idade
+    };
+    strcpy(pessoa.nome, nome);
+    return pessoa;
+}

@@ -1,0 +1,5 @@
+if (scanf("%d", &valor) != 1){
+    printf("Erro na leitura do valor para o tipo!");
+    return 10; // interrompe o programa com um código de status
+             // usar #define para o código de status ficar legível
+}

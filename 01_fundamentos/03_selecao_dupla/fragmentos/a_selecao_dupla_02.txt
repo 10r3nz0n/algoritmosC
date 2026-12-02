@@ -1,0 +1,5 @@
+if (idade >= 18) {
+    printf ("Você é maior de idade!!!");
+} else if (idade < 18) {
+    printf ("Você não é maior de idade!!!");
+}

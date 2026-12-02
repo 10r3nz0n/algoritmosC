@@ -1,0 +1,3 @@
+int notas[3];
+lerVetorInt(notas, 3);
+escreverVetorInt(notas, 3);

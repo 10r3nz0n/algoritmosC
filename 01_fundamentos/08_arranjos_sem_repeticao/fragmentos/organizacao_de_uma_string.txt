@@ -1,0 +1,1 @@
+char sigla[5] = "LAB";

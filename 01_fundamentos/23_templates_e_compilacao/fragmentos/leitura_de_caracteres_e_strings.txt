@@ -1,0 +1,3 @@
+char lerChar(char *mensagem);
+void lerString(char variavel[], char *mensagem,
+               short int tamanho);

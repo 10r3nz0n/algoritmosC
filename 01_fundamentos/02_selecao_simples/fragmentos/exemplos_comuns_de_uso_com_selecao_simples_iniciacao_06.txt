@@ -1,0 +1,3 @@
+if (strcmp(palavra, "SIM") == 0){
+    printf("A palavra corresponde ao valor esperado.");
+}
